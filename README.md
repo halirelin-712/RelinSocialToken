@@ -152,3 +152,5 @@ contract RelinSocialToken {
         referralRewardRate = newRate;
     }
 }
+
+[block:45431066 txIndex:100]from: 0x04C...63aE5to: RelinSocialToken.(constructor)value: 0 weidata: 0x608...20033logs: 1hash: 0xe2d...5690b
